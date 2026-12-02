@@ -171,6 +171,23 @@ else* needs `task.manage_watchers`; a contact may always add or remove
 themselves. Watchers are not assignees: use `pm_assign_task` for the assignee,
 and this tool will refuse to quietly drop one.
 
+## Logging time
+
+**`pm_log_time`** records time actually spent: `task_id`, `hours` and an
+optional `description` of what it went on. `hours` is a number of hours (`1.5`)
+or a string — `"1,5"`, `"1:30"`, `"1h 30m"`, `"90m"` — rounded to 0.01 h,
+greater than 0 and at most 9999.99 per entry.
+
+- **It adds, never overwrites.** Each call is a separate entry dated today;
+  the task's `spent_hours` is the sum of its entries. Do not call it again to
+  "correct" a number — that doubles it. Fixing or removing an entry is done in
+  the pm interface.
+- Allowed to whoever may edit the task (`task.edit`) and to its assignees,
+  co-assignees included; anyone else gets `access_denied`.
+- `estimated_hours` (the plan) is a different field, set with `pm_update_task`.
+- The response carries the new entry and the task's new `spent_hours`; the
+  entries themselves are listed in `pm_get_task` as `time_entries`.
+
 ## Linking tasks
 
 pm stores a relation between two tasks as **one** row and reads it from both

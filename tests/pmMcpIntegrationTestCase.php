@@ -83,6 +83,8 @@ abstract class pmMcpIntegrationTestCase extends TestCase
             $dependency_model->deleteByField('task_id', $t['id']);
             $dependency_model->deleteByField('depends_on_task_id', $t['id']);
             $task_tag_model->deleteByTask($t['id']);
+            (new pmTaskTimesModel())->deleteByTask($t['id']);
+            (new pmTaskParticipantModel())->deleteByField('task_id', $t['id']);
             $task_model->deleteById($t['id']);
         }
         (new pmTagModel())->deleteByField('project_id', $pid);

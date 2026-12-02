@@ -822,3 +822,24 @@ msgstr ""
 
 msgid "You lack the sprint.edit permission in some of the listed projects; their workflow selection was kept as stored."
 msgstr ""
+
+msgid "Log time"
+msgstr ""
+
+msgid "Log time spent on a task, with an optional note (requires the task.edit permission or being an assignee)."
+msgstr ""
+
+msgid "Log time actually spent on a task, with an optional note on what it was spent on. Each call adds a separate time entry dated today; the task's spent time is the sum of its entries. Allowed to whoever may edit the task and to its assignees. Returns the created entry and the task's new spent time."
+msgstr ""
+
+msgid "Cannot read the time spent. Pass a number of hours (1.5) or a string such as \"1:30\", \"1h 30m\" or \"90m\"."
+msgstr ""
+
+msgid "The time spent must be greater than 0 (at least 0.01 h)."
+msgstr ""
+
+msgid "The time spent cannot exceed %s h in one entry."
+msgstr ""
+
+msgid "You cannot log time on this task: it takes the right to edit the task or being its assignee."
+msgstr ""
