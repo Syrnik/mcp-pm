@@ -5,6 +5,18 @@ All notable changes to the **pm MCP plugin** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **`pm_log_time` — log time spent on a task** (Task PMCP-581). Takes the
+  task, the time (a number of hours or a string such as `"1:30"`,
+  `"1h 30m"`, `"90m"`) and an optional note on what it was spent on, and adds
+  a time entry dated today through pm's own `pmTask::addTimeEntry()` — so the
+  entry is in the task's time list and history and `spent_hours` is
+  recalculated, exactly as when logged in the pm interface. Entries
+  accumulate. Allowed to whoever may edit the task and to its assignees,
+  co-assignees included. Gated by the new `pm_log_time` right (Tasks group).
+
 ## [1.6.0] - 2026-11-23
 
 ### Added

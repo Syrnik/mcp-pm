@@ -96,6 +96,9 @@ class mcpPmPlugin extends mcpPlugin
         // ===== Stage 9 — External links: helpdesk/crm/shop (2 tools) =====
         $registry->addTool(new pmMcpManageExternalLinksTool());
         $registry->addTool(new pmMcpFindTasksByExternalTool());
+
+        // ===== Time tracking (1 tool) =====
+        $registry->addTool(new pmMcpLogTimeTool());
     }
 
     /**
@@ -374,6 +377,13 @@ class mcpPmPlugin extends mcpPlugin
                     'group_title' => _wp('Tasks'),
                     'title'       => _wp('Manage external links'),
                     'description' => _wp('Link a task to a record in another integrated app (helpdesk request, crm deal, shop order), or remove that link (requires the task.edit permission).'),
+                ),
+                array(
+                    'name'        => 'pm_log_time',
+                    'group'       => 'pm.tasks',
+                    'group_title' => _wp('Tasks'),
+                    'title'       => _wp('Log time'),
+                    'description' => _wp('Log time spent on a task, with an optional note (requires the task.edit permission or being an assignee).'),
                 ),
 
                 // ===== Projects group — write (4 rights) =====

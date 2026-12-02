@@ -14,7 +14,7 @@ use PHPUnit\Framework\TestCase;
 
 class pmMcpSmokeTest extends TestCase
 {
-    private const EXPECTED_TOOL_COUNT = 37;
+    private const EXPECTED_TOOL_COUNT = 38;
 
     private function plugin(): mcpPmPlugin
     {

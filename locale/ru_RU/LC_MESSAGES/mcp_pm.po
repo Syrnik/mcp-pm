@@ -822,3 +822,24 @@ msgstr "Для смены проектов спринта нужно право 
 
 msgid "You lack the sprint.edit permission in some of the listed projects; their workflow selection was kept as stored."
 msgstr "У вас нет права sprint.edit в некоторых из указанных проектов; их выбор воркфлоу оставлен как был."
+
+msgid "Log time"
+msgstr "Учёт времени"
+
+msgid "Log time spent on a task, with an optional note (requires the task.edit permission or being an assignee)."
+msgstr "Фиксация затраченного на задачу времени с необязательным комментарием (нужно право task.edit или быть исполнителем)."
+
+msgid "Log time actually spent on a task, with an optional note on what it was spent on. Each call adds a separate time entry dated today; the task's spent time is the sum of its entries. Allowed to whoever may edit the task and to its assignees. Returns the created entry and the task's new spent time."
+msgstr "Фиксирует фактически затраченное на задачу время с необязательным комментарием, на что оно ушло. Каждый вызов добавляет отдельную запись с сегодняшней датой; затраченное время задачи — сумма её записей. Доступно тем, кто может редактировать задачу, и её исполнителям. Возвращает созданную запись и новое затраченное время задачи."
+
+msgid "Cannot read the time spent. Pass a number of hours (1.5) or a string such as \"1:30\", \"1h 30m\" or \"90m\"."
+msgstr "Не удалось разобрать затраченное время. Передайте число часов (1.5) или строку вида «1:30», «1h 30m» или «90m»."
+
+msgid "The time spent must be greater than 0 (at least 0.01 h)."
+msgstr "Затраченное время должно быть больше 0 (не меньше 0,01 ч)."
+
+msgid "The time spent cannot exceed %s h in one entry."
+msgstr "Затраченное время в одной записи не может превышать %s ч."
+
+msgid "You cannot log time on this task: it takes the right to edit the task or being its assignee."
+msgstr "Вы не можете фиксировать время по этой задаче: для этого нужно право на редактирование задачи или быть её исполнителем."
